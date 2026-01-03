@@ -1,0 +1,9 @@
+# fastapi
+# uvicorn
+# pandas
+# scikit-learn
+# transformers
+# torch
+# spacy
+# pymongo
+# python-dotenv
